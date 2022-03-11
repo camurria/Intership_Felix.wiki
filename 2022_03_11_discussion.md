@@ -1,2 +1,6 @@
 - webpage of reference:
 - pyscamp: compare 2 timeseries with matrix profile
+- first tests with matrix profile out of a random time series : ok
+- start to use GW data: length of the filter to adjust
+- ACTION: try with gaussian noise + simulated signal with m of the length of the signal
+- ACTION: try with GW150914 data bandpassed, maybe L1 vs H1 
