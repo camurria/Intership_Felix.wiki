@@ -1,5 +1,5 @@
 - webpage of reference: [https://scamp-docs.readthedocs.io/en/latest/pyscamp/pyscamp.html](pyscamp documentation)
-- Tutorials talks on Youtube: [https://www.youtube.com/watch?v=1ZHW977t070](Part1) (introduction, no details) and [https://www.youtube.com/watch?v=LnQneYvg84M](Part2) (details of the methods)
+- Tutorials talks on Youtube: [Part1](https://www.youtube.com/watch?v=1ZHW977t070) (introduction, no details) and [Part2](https://www.youtube.com/watch?v=LnQneYvg84M)(details of the methods)
 - pyscamp: compare 2 timeseries with matrix profile
 - first tests with matrix profile out of a random time series : ok
 - start to use GW data: length of the filter to adjust
