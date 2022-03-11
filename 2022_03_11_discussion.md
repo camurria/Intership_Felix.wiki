@@ -1,1 +1,2 @@
-- pyscamp
+- webpage of reference:
+- pyscamp: compare 2 timeseries with matrix profile
