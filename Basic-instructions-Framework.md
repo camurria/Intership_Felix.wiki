@@ -31,8 +31,10 @@ Execution folder created. The id is random_id.
 In the folder executions you will have a folder _random_id_model_name_conf_name_
 
 - To train your network just digit _train random_id_
+   - the script actually executed is Framework/engine/code/training_scripts/train_1.py
 - The data have to be in the folder Framework/data
 - To test your network just digit _test random_id_
+   - the script actually executed is Framework/engine/code/test_scripts/test_1.py
 - Postprocess with _postprocess random_id_
 - Roc cuve of different executions: ROC _random_id2 random_id1_
 The curves have been saved in subdir ROC_xxxxxx of visualization/.
