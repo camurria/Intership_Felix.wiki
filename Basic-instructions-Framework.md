@@ -11,7 +11,8 @@ _conda activate tensorflow_
         `source env.sh L`
         `source source_project.sh`
 `}`
- 
+
+- Set the correct path of the local repository L_REPO in the script user-env.sh 
 - When you are in the folder sample-generator/Framework you can simply run the command _framework_ to set it up.
 
 - Create a new network model with the command:
