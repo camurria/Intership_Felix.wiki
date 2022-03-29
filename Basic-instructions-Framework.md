@@ -7,10 +7,10 @@ This should install an environment called tensorflow: check that it works with
 _conda activate tensorflow_
 
 - Add in your .bahrc
-function framework(){
-        source env.sh L
-        source source_project.sh
-}
+`function framework(){`
+        `source env.sh L`
+        `source source_project.sh`
+`}`
  
 - When you are in the folder sample-generator/Framework you can simply run the command _framework_ to set it up.
 
