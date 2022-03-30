@@ -39,5 +39,5 @@ The configuration file defines the data sets used for training and testing. Ther
 - To test your network just digit _test random_id_
    - the script actually executed is Framework/engine/code/test_scripts/test_1.py
 - Postprocess with _postprocess random_id_
-- Roc cuve of different executions: ROC _random_id2 random_id1_
+- ROC curve of different executions: ROC _random_id2 random_id1_
 The curves have been saved in subdir ROC_xxxxxx of visualization/.
