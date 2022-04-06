@@ -13,7 +13,7 @@
 
 **Anirudh's Study**
 
-- By the mean of _Global Objectives_, use different _loss functions_ to use in these CNN. The objective being of reducing the FAR == FPR. 
+- By the mean of _Global Objectives_, use different _loss functions_ to use in these CNN. The objective being of minimizing the **False Alarm Rate**, which corresponds to the **False Positive Rate** (FPR). 
 - First, identify the best _loss function_. Try with the original classic CNN, then with the other 2 (TCN & IT).
 
 **Work to do**
