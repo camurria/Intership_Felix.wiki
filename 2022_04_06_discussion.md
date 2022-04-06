@@ -9,7 +9,7 @@
   - Types of CNN used for now:
     - Classic CNN, with diff optimizer (Adam then NAdam), with additionnal filters: FAR >> 10^-6;
     - Then **Temporal Convolutional Network** (TCN), that work better. Problem: Receptive field != size of data. Solution: downsample data --> 1kHz;
-    - Then **Inception Time Network** (IT), that also works well. Problem: Overfit appears very quickly, that nothing seem to solve
+    - Then **Inception Time Network** (IT), that also works well. Problem: Overfit appears very quickly, that nothing seem to solve.
 
 **Anirudh's Study**
 
@@ -19,5 +19,5 @@
 **Work to do**
 
 - Summarize the work of Anirudh
-- Implement the loss functions selected into the Framework
+- Implement the _loss functions_ selected into the Framework
 - Try to solve the overfit problem of the **IT Network**.
