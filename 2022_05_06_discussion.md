@@ -13,7 +13,7 @@
 
 
 ### Reproductibility of the results: 
-The trainings have a great part of randomness: when splitting the samples in train/test sets, when initializing, when applying _dropout_. It makes the results unreproductible
+The trainings have a great part of randomness: when splitting the samples in train/test sets, when initializing, when applying _dropout_. It makes the results unreproductible.
   - **Action:** Estimate the error band associated to the trainings, or take the _average_ of 10 trainings instead of only one.
 
 
