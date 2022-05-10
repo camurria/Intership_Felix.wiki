@@ -7,7 +7,7 @@
 
 
 ### Presenting the work to GW experts: The jargon used by experts is specific to every field, to be understood, I need to be careful of some expressions:
-  - The _False Positive Rate_ is something connotated, it is better to use _False Positives_.
+  - The _False Alarm Rate_ is something connotated, it is better to use _False Positive Rate_.
   - The concepts of _Accuracy_, _Precision_ and _Recall_ should be reminded in the beginning.
   - A quick note on the tools used to make the classifier: explain how the samples are made (1 second, interval of masses, etc.)
 
