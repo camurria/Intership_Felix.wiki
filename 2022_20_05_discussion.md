@@ -19,5 +19,5 @@ The weights seems to improve a bit, but it is not obvious. We do not understand 
 ### How to proceed next
 
 - Make sure what is used is correctly understood, like the batch size, the label weights, etc.
-- Draw conclusions of the different tests, to choose a direction, so that we can go on with the rest. For example, try with TCN or IT.'
+- Draw conclusions of the different tests, to choose a direction, so that we can go on with the rest. For example, try with TCN or IT.
 - Conclusions should appear in a file summary, in order to use it for the internship report and to leave a trace of the work.
