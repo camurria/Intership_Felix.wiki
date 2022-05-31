@@ -1,3 +1,3 @@
 - Check how do <keras.metrics> work, why the metrics computed on the validation set doesn't work.
 - The target study shows that there is no clear dependency on the target, we could choose a local minima as a working point.
-- Edoardo proposed to use the LAL tool "(https://lscsoft.docs.ligo.org/lalsuite/lalsimulation/group___l_a_l_sim_burst__h.html#ga185cb3e383cef61249ec113ba80626ea)XLALSimBurstSineGaussian()"
+- Edoardo proposed to use the LAL tool [XLALSimBurstSineGaussian()](https://lscsoft.docs.ligo.org/lalsuite/lalsimulation/group___l_a_l_sim_burst__h.html#ga48af8749514bff7f73ff72dfad37d26f)
