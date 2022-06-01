@@ -8,5 +8,5 @@ _Results a bit puzzling: When training (on 15 loops) on different losses, on dif
 
 _Maybe try to have clean results on the GOL study to put in the report, before starting this._
 #### Check how real signals are classified. Be careful to treat the data in the same way : whiten(generate_signals/my_whiten) + bandpass
-_Take events from 'GWTC-1-confident', 'GWTC-2.1-confident', 'GWTC-3-confident'_
+_Take events from 'GWTC-1-confident', 'GWTC-2.1-confident', 'GWTC-3-confident' = all 90 confident events from now_
 #### Softmax effect during the training
